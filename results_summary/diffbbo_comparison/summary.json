@@ -1,0 +1,75 @@
+{
+  "config": {
+    "num_steps": 200,
+    "hidden": 128,
+    "ensemble": 5,
+    "p_uncond": 0.1,
+    "guidance_weight": 2.0,
+    "weights": [
+      0.6,
+      0.7,
+      0.8,
+      0.9,
+      1.0
+    ],
+    "n_unc_samples": 8,
+    "init_epochs": 120,
+    "round_epochs": 25,
+    "rounds": 100,
+    "lr": 0.0005,
+    "seeds": [
+      2,
+      3
+    ]
+  },
+  "note": "Diff-BBO conditions on a scalar objective and cannot represent multi-objective targets; MOO problems are runnable by DALI only.",
+  "results": {
+    "steel_fatigue": {
+      "DiffBBO": {
+        "n_seeds": 10,
+        "final_best_mean": -221.09305419921876,
+        "final_best_std": 2.952851890944735,
+        "auc_mean": -22166.906973266603,
+        "auc_std": 245.68585021987363,
+        "total_wall_clock_sec": 4705.292307501251,
+        "mean_cycle_time_sec": 4.616849837000191
+      },
+      "DALIv2_serial": {
+        "n_seeds": 10,
+        "final_best_mean": -225.42217254638672,
+        "final_best_std": 4.504652982223273,
+        "auc_mean": -22507.725174713134,
+        "auc_std": 466.68694897810275,
+        "total_wall_clock_sec": 26499.353214899806,
+        "mean_cycle_time_sec": 30.148995407000765
+      },
+      "DALIv2_batch": {
+        "n_seeds": 10,
+        "final_best_mean": -226.57666625976563,
+        "final_best_std": 5.359463961154734,
+        "auc_mean": -4335.927767944336,
+        "auc_std": 98.01610438231108,
+        "total_wall_clock_sec": 4259.136602199935,
+        "mean_cycle_time_sec": 22.114306399998167
+      },
+      "DALIv1_batch": {
+        "n_seeds": 10,
+        "final_best_mean": -229.35136871337892,
+        "final_best_std": 4.817703503239261,
+        "auc_mean": -4358.429790496826,
+        "auc_std": 90.72277534950697,
+        "total_wall_clock_sec": 3108.988653599998,
+        "mean_cycle_time_sec": 15.325386294999948
+      }
+    }
+  },
+  "daliv2serial_vs_diffbbo_mannwhitney": {
+    "steel_fatigue": {
+      "p_two_sided": 0.0277136587868594,
+      "daliv2_serial_mean": -225.42217254638672,
+      "diffbbo_mean": -221.09305419921876,
+      "delta": -4.329118347167963,
+      "n_seeds": 10
+    }
+  }
+}

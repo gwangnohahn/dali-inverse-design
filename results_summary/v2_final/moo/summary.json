@@ -1,0 +1,17 @@
+{
+  "note": "per-cycle nHV uses fixed dataset bounds; union-normalized final nHV in moo_union_summary.json",
+  "results": {
+    "methane_conv": {
+      "DALIv2": {
+        "n_seeds": 10,
+        "final_nhv_fixed_mean": 1.0260170110921272,
+        "final_nhv_fixed_std": 0.08770921890757409,
+        "final_pareto_size_mean": 49.3,
+        "total_wall_clock_sec": 5546.702098600079,
+        "oracle_evals_per_run": [
+          100
+        ]
+      }
+    }
+  }
+}

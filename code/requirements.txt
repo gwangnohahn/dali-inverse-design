@@ -1,0 +1,12 @@
+# Tested with Python 3.13.7 (also runs on 3.11). PyTorch 2.8.0.
+numpy
+pandas
+scikit-learn
+xgboost
+matplotlib
+torch>=2.8.0
+openpyxl
+scikit-optimize
+botorch
+gpytorch
+pymoo

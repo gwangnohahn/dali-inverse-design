@@ -1,0 +1,62 @@
+{
+  "metric": "normalized hypervolume (same fixed normalization as baselines)",
+  "config": {
+    "num_target_candidates": 1000,
+    "knn_k": 2,
+    "batch_size": 5,
+    "initial_train_size": 200,
+    "oracle_eval_budget_per_run": 100
+  },
+  "results": {
+    "steel_fatigue": {
+      "DALI": {
+        "n_seeds": 10,
+        "final_nhv_mean": 0.6208904027456377,
+        "final_nhv_std": 0.0710558296016325,
+        "final_pareto_size_mean": 20.7,
+        "final_pareto_size_std": 9.28619046398109,
+        "total_wall_clock_sec": 4859.40111690003,
+        "oracle_evals_per_run": [
+          100
+        ],
+        "final_nhv_per_seed": {
+          "43": 0.6400491310395798,
+          "77": 0.6119679141472777,
+          "777": 0.6051666916931705,
+          "34": 0.6078557123245776,
+          "1004": 0.6066145458593161,
+          "0": 0.5987959127957153,
+          "1": 0.7619963476104422,
+          "2": 0.5176574818333551,
+          "3": 0.7105538594886639,
+          "7": 0.5482464306642775
+        }
+      }
+    },
+    "methane_conv": {
+      "DALI": {
+        "n_seeds": 10,
+        "final_nhv_mean": 1.0576295504098565,
+        "final_nhv_std": 0.0441899687521207,
+        "final_pareto_size_mean": 29.4,
+        "final_pareto_size_std": 9.118966803073446,
+        "total_wall_clock_sec": 4855.481006899994,
+        "oracle_evals_per_run": [
+          100
+        ],
+        "final_nhv_per_seed": {
+          "43": 0.9994804154694068,
+          "77": 1.0796581030142367,
+          "777": 1.1232821434678226,
+          "34": 1.0676904575172657,
+          "1004": 0.9761345212270662,
+          "0": 1.0749987492959832,
+          "1": 1.08216503912897,
+          "2": 1.0795554484983874,
+          "3": 1.0239670408932888,
+          "7": 1.0693635855861368
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "config": {
+    "initial_train_size": 200,
+    "trials": 20,
+    "batch_size": 5,
+    "num_target_candidates": 200,
+    "num_comp_samples": 8,
+    "alpha_uncertainty": 0.7,
+    "candidate_score_percentile": 80,
+    "knn_k": 5,
+    "oracle_seed": 0,
+    "n_verifiers": 5,
+    "verifier_keep_frac": 0.5,
+    "w_perf": 0.5,
+    "pi_start": 60.0,
+    "pi_end": 90.0,
+    "seeds": [
+      43,
+      77,
+      777,
+      34,
+      1004
+    ]
+  },
+  "results": {
+    "methane_conv": {
+      "DALIv2": {
+        "n_seeds": 5,
+        "final_best_mean": 27.157128524780273,
+        "final_best_std": 0.3366158007935603,
+        "auc_mean": 508.7703711462397,
+        "auc_std": 5.705864788345492,
+        "mean_cycle_time_sec": 17.816050550000146,
+        "final_best_per_seed": {
+          "43": 26.5931396484375,
+          "77": 27.3662166595459,
+          "777": 27.3662166595459,
+          "34": 27.09385299682617,
+          "1004": 27.3662166595459
+        }
+      },
+      "DALI_v1": {
+        "n_seeds": 5,
+        "final_best_mean": 27.122139358520506,
+        "final_best_std": 0.2931435468302367,
+        "auc_mean": 497.7432386259722,
+        "auc_std": 11.699268979311285,
+        "mean_cycle_time_sec": 15.605524809000016,
+        "final_best_per_seed": {
+          "43": 27.3662166595459,
+          "77": 27.3662166595459,
+          "777": 26.648344039916992,
+          "34": 27.114959716796875,
+          "1004": 27.114959716796875
+        }
+      }
+    },
+    "power_plant": {
+      "DALIv2": {
+        "n_seeds": 5,
+        "final_best_mean": 492.9991928710938,
+        "final_best_std": 2.0567074399664875,
+        "auc_mean": 9358.575749267578,
+        "auc_std": 28.48561626112683,
+        "mean_cycle_time_sec": 17.366536900000064,
+        "final_best_per_seed": {
+          "43": 494.21,
+          "77": 491.16,
+          "777": 490.79,
+          "34": 495.6759643554688,
+          "1004": 493.16
+        }
+      },
+      "DALI_v1": {
+        "n_seeds": 5,
+        "final_best_mean": 494.2274460449219,
+        "final_best_std": 4.471292594647352,
+        "auc_mean": 9360.563673461915,
+        "auc_std": 30.278450723673583,
+        "mean_cycle_time_sec": 15.589161198999994,
+        "final_best_per_seed": {
+          "43": 494.21,
+          "77": 491.16,
+          "777": 490.79,
+          "34": 501.8172302246094,
+          "1004": 493.16
+        }
+      }
+    }
+  },
+  "v2_vs_v1_mannwhitney": {
+    "methane_conv": {
+      "U": 13.0,
+      "p_two_sided": 1.0,
+      "p_v2_greater": 0.5,
+      "v2_mean": 27.157128524780273,
+      "v1_mean": 27.122139358520506,
+      "v2_minus_v1": 0.034989166259766336
+    },
+    "power_plant": {
+      "U": 12.0,
+      "p_two_sided": 1.0,
+      "p_v2_greater": 0.5837405936603622,
+      "v2_mean": 492.9991928710938,
+      "v1_mean": 494.2274460449219,
+      "v2_minus_v1": -1.2282531738281364
+    }
+  }
+}
