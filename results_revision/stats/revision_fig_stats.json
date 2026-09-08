@@ -1,0 +1,51 @@
+{
+  "figR1_final_cum_violations": {
+    "cbranin2": {
+      "DALIv2": 3.7,
+      "BO": 19.5,
+      "TuRBO": 24.7,
+      "GA": 8.5,
+      "Random": 75.9
+    },
+    "cgm6": {
+      "DALIv2": 0.0,
+      "BO": 90.8,
+      "TuRBO": 30.3,
+      "GA": 30.1,
+      "Random": 78.5
+    }
+  },
+  "figR2_gap_vs_turbo": {
+    "gm6_broad_cin": 0.06698723422106234,
+    "gm6_broad_ctail": 0.45053031536890265,
+    "gm6_broad_cout": 0.3026375988567134,
+    "gm6_mid_cin": 0.06847786080964757,
+    "gm6_mid_ctail": 0.38163031042552376,
+    "gm6_mid_cout": 0.37383612500843333,
+    "gm6_sparse_cin": 0.046647667338730825,
+    "gm6_sparse_ctail": 0.200567953974631,
+    "gm6_sparse_cout": 0.3238139062862039
+  },
+  "figR3_gm6_mid_cin": {
+    "DALIv2": {
+      "final_min_dist_to_optimum": 0.04914519042457091,
+      "mean_knn5_dist_to_warmstart": 0.1193297094865602
+    },
+    "BO": {
+      "final_min_dist_to_optimum": 0.1832376449576592,
+      "mean_knn5_dist_to_warmstart": 0.6161665021936623
+    },
+    "TuRBO": {
+      "final_min_dist_to_optimum": 0.0028002661999078646,
+      "mean_knn5_dist_to_warmstart": 0.16452755003944639
+    },
+    "GA": {
+      "final_min_dist_to_optimum": 0.020827913587240638,
+      "mean_knn5_dist_to_warmstart": 0.17630147662587323
+    },
+    "Random": {
+      "final_min_dist_to_optimum": 0.3551131891063458,
+      "mean_knn5_dist_to_warmstart": 0.33265276858841913
+    }
+  }
+}

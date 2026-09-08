@@ -7,3 +7,21 @@ you may not use this file except in compliance with the License.
 You may obtain a copy of the License at
 
     http://www.apache.org/licenses/LICENSE-2.0
+
+--------------------------------------------------------------------------------
+Third-party datasets
+
+This repository references three benchmark datasets from third parties:
+
+- Steel Fatigue Strength (SFS): Agrawal et al., Integr. Mater. Manuf. Innov. 3
+  (2014) 90-108; original data from the NIMS MatNavi fatigue database. NOT
+  redistributed here (see code/dataset/README.md for how to obtain it).
+- Non-Oxidative Methane Conversion (NOMC): S.W. Lee et al., Chem. Eng. J. 481
+  (2024) 148286; compiled from the paper's Supplementary Information. NOT
+  redistributed here (closed-access source; see code/dataset/README.md for how
+  to obtain it).
+- Combined Cycle Power Plant (CCPP): Tufekci, Int. J. Electr. Power Energy Syst.
+  60 (2014) 126-140; UCI Machine Learning Repository. Included with attribution.
+
+These datasets remain under their original owners' terms and are not covered by
+this repository's Apache 2.0 license.

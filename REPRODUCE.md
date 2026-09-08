@@ -5,6 +5,12 @@ All commands are run from inside `code/`. Default seeds are
 Each driver writes per-seed CSVs and a `summary.json` under `../results/<name>/`.
 Reference summaries are in `../results_summary/` (same relative names).
 
+> Note: the emulator experiments below need `code/dataset/steel_fatigue.xlsx` and
+> `code/dataset/methane_conv.xlsx`, which are **not** redistributed in this
+> repository — see `code/dataset/README.md` for how to obtain and verify them
+> (SHA-256 checksums provided). The synthetic benchmark and the DTLZ2 check
+> (revision experiments) run without any dataset files.
+
 ```bash
 cd code
 ```
@@ -70,3 +76,40 @@ python make_fig7.py
 python make_fig8.py
 python verify_integrity.py         # re-derives reported stats from raw CSVs
 ```
+
+## Revision experiments (Digital Discovery revision; SI Sections 7-8)
+
+All commands run from inside `code/`. Seeds: 43 77 777 34 1004 0 1 2 3 7.
+
+```bash
+# Track A/B/C: standard functions, sparsity-coverage family, constrained problems
+python run_synthetic_benchmark.py --track A
+python run_synthetic_benchmark.py --track B --methods DALIv2,BO,TuRBO,GA,Random
+python run_synthetic_benchmark.py --track C --methods DALIv2,BO,TuRBO,GA,Random
+
+# Local-exploitation (LE) diagnostic + LE-only control (Tracks B and C)
+python run_dali_le.py    # Track B (writes ../results/synthetic_benchmark/track_B_LE)
+python run_dali_le.py --problems cbranin2,cgm6 \
+    --outdir ../results/synthetic_benchmark/track_C_LE
+
+# Warm-start size sensitivity on the constrained problems (repeat for 20/50/100;
+# N=200 reuses track_C / track_C_LE above)
+python run_synthetic_benchmark.py --track C --methods DALIv2 --warm-n 50 \
+    --outdir ../results/synthetic_benchmark/track_C_warm50
+python run_dali_le.py --problems cbranin2,cgm6 --methods DALIv2LE --warm-n 50 \
+    --outdir ../results/synthetic_benchmark/track_C_LE_warm50
+
+# DTLZ2 (M=3, D=6): DALI vs qNEHVI vs NSGA-II, nHV with Holm-corrected MWU
+python run_synthetic_moo_dtlz2.py
+
+# Proposal-coordinate logging on SFS/NOMC/CCPP (density analysis, SI Section 8)
+python run_dali_v2_logx.py
+
+# Figures
+python make_revision_figs.py     # Fig. 10, Fig. S12-S15
+python make_warmstart_fig.py     # Fig. S16
+python make_density_fig.py       # Fig. S17
+```
+
+Reference raw results are provided under `results_revision/`
+(folder-to-figure mapping in `results_revision/README.md`).

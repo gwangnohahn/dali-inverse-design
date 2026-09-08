@@ -1,0 +1,80 @@
+{
+  "config": {
+    "initial_train_size": 200,
+    "trials": 20,
+    "batch_size": 5,
+    "num_target_candidates": 200,
+    "num_comp_samples": 8,
+    "alpha_uncertainty": 0.7,
+    "candidate_score_percentile": 80,
+    "knn_k": 5,
+    "oracle_seed": 0,
+    "n_verifiers": 5,
+    "verifier_keep_frac": 0.5,
+    "w_perf": 0.5,
+    "pi_start": 60.0,
+    "pi_end": 90.0,
+    "seeds": [
+      43,
+      77,
+      777,
+      34,
+      1004,
+      0,
+      1,
+      2,
+      3,
+      7
+    ],
+    "protocol_notes": "oracle=analytic ground truth; bounds=known box; Track C death penalty on infeasible proposals"
+  },
+  "results": {
+    "cbranin2": {
+      "DALIv2": {
+        "n_seeds": 10,
+        "final_best_f_mean": 2.3262203462634035,
+        "final_best_f_std": 0.70588609534476,
+        "auc_mean": -48.73722613990282,
+        "auc_std": 16.430647756772565,
+        "mean_cycle_time_sec": 11.126503694800196,
+        "total_infeasible_mean": 4.9,
+        "final_best_f_per_seed": {
+          "43": 3.111204460316767,
+          "77": 1.969564318981828,
+          "777": 3.1504659368922647,
+          "34": 3.4053931727986573,
+          "1004": 2.6144462133717514,
+          "0": 1.6434324716768811,
+          "1": 2.0378940548429947,
+          "2": 2.231244258324605,
+          "3": 1.7048066091364191,
+          "7": 1.3937519662918645
+        }
+      }
+    },
+    "cgm6": {
+      "DALIv2": {
+        "n_seeds": 10,
+        "final_best_f_mean": -0.9282388354937823,
+        "final_best_f_std": 0.02913388060917174,
+        "auc_mean": 17.599366290407296,
+        "auc_std": 0.5163401154636276,
+        "mean_cycle_time_sec": 11.828409745576792,
+        "total_infeasible_mean": 0.9,
+        "final_best_f_per_seed": {
+          "43": -0.9624038218340089,
+          "77": -0.9402174844098264,
+          "777": -0.9460758328053092,
+          "34": -0.8811220224874469,
+          "1004": -0.9496460344396817,
+          "0": -0.93345420930846,
+          "1": -0.8716162609785824,
+          "2": -0.9280830342730256,
+          "3": -0.9371446071318764,
+          "7": -0.9326250472696054
+        }
+      }
+    }
+  },
+  "dali_vs_baselines": {}
+}

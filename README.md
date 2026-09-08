@@ -12,8 +12,8 @@ model, and select a batch with a verifier/uncertainty/diversity filter.
 > the manuscript convention.
 
 This repository accompanies the manuscript *"Diffusion-based Active Learning for Inverse
-Design: A Unified Framework and a Systematic Benchmark for Single- and Multi-objective
-Optimization"* (submitted to *Digital Discovery*).
+Design: A Modular Framework Unifying Single-/Multi-objective and Serial/Batch
+Optimization"* (*Digital Discovery*, under revision; Manuscript ID DD-ART-07-2026-000538).
 
 ## Repository structure
 
@@ -66,6 +66,29 @@ All experiment drivers, exact commands, seeds, and expected outputs are document
 to `../results/...`; the reference summaries are provided under `results_summary/` for
 comparison, and `verify_integrity.py` re-derives the reported statistics from the raw CSVs.
 
+## Revision experiments (synthetic benchmark and diagnostics)
+
+The Digital Discovery revision adds a synthetic benchmark with analytical
+ground-truth oracles (SI Sections 7–8 of the revised manuscript). New drivers,
+all run from inside `code/`:
+
+```
+problems_synthetic.py        # analytical test functions, 3x3 Gaussian-mixture family,
+                             # constrained Branin / constrained 6-D landscape, DTLZ2
+run_synthetic_benchmark.py   # standard functions, sparsity-coverage family,
+                             # constrained problems, LE diagnostic, warm-start sweep
+run_synthetic_moo_dtlz2.py   # DTLZ2 (M=3, D=6): DALI vs qNEHVI vs NSGA-II
+run_dali_v2_logx.py          # proposal-coordinate logging on the emulator datasets
+make_revision_figs.py        # Fig. 10 and Fig. S12-S15 from the raw CSVs
+make_warmstart_fig.py        # Fig. S16 (warm-start size sensitivity)
+make_density_fig.py          # Fig. S17 (proposal-density analysis)
+make_cgm6_viz.py             # constrained 6-D landscape visualization
+```
+
+Seed-level raw results for every revision experiment are provided under
+`results_revision/` (see `results_revision/README.md` for the folder-to-figure map).
+The synthetic benchmark requires no external datasets.
+
 ## Data
 
 The three benchmark datasets and their original sources/licenses are described in
@@ -75,8 +98,8 @@ The three benchmark datasets and their original sources/licenses are described i
 
 ```bibtex
 @article{dali_inverse_design,
-  title   = {Diffusion-based Active Learning for Inverse Design: A Unified Framework
-             and a Systematic Benchmark for Single- and Multi-objective Optimization},
+  title   = {Diffusion-based Active Learning for Inverse Design: A Modular Framework
+             Unifying Single-/Multi-objective and Serial/Batch Optimization},
   author  = {Ahn, Gwang-Noh and Mottafegh, Amirreza and Jang, Seunghun and Na, Gyoung S.},
   journal = {Digital Discovery},
   year    = {2026},

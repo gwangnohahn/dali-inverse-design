@@ -1,0 +1,50 @@
+{
+  "config": {
+    "problem": "DTLZ2 M=3 D=6",
+    "trials": 20,
+    "seeds": [
+      43,
+      77,
+      777,
+      34,
+      1004,
+      0,
+      1,
+      2,
+      3,
+      7
+    ]
+  },
+  "results": {
+    "DALIv2MOO": {
+      "n_seeds": 10,
+      "final_nhv_mean": 0.8989233023060524,
+      "final_nhv_std": 0.01418416663040412,
+      "final_pareto_size_mean": 52.7
+    },
+    "qNEHVI": {
+      "n_seeds": 10,
+      "final_nhv_mean": 0.9474974594545141,
+      "final_nhv_std": 0.0038901260318548988,
+      "final_pareto_size_mean": 37.6
+    },
+    "NSGA2": {
+      "n_seeds": 10,
+      "final_nhv_mean": 0.8774479107144103,
+      "final_nhv_std": 0.03191152413024971,
+      "final_pareto_size_mean": 38.1
+    }
+  },
+  "mannwhitney": {
+    "DALIv2MOO_vs_qNEHVI": {
+      "p_two_sided": 0.00018267179110955002,
+      "dali_mean": 0.8989233023060524,
+      "other_mean": 0.9474974594545141
+    },
+    "DALIv2MOO_vs_NSGA2": {
+      "p_two_sided": 0.07566157214388704,
+      "dali_mean": 0.8989233023060524,
+      "other_mean": 0.8774479107144103
+    }
+  }
+}

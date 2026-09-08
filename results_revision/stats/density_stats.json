@@ -1,0 +1,65 @@
+{
+  "steel_fatigue": {
+    "median_knn5": {
+      "warm-start (self)": 0.2286539412453369,
+      "held-out data": 0.23754644930521795,
+      "DALI proposals": 0.87887574030596,
+      "uniform random": 3.2637589338658177
+    },
+    "best_proposal_distance_percentile_mean": 29.7,
+    "best_proposal_distance_percentile_per_seed": [
+      0.0,
+      7.000000000000001,
+      0.0,
+      33.0,
+      12.0,
+      15.0,
+      38.0,
+      11.0,
+      99.0,
+      82.0
+    ]
+  },
+  "methane_conv": {
+    "median_knn5": {
+      "warm-start (self)": 0.45013324977298874,
+      "held-out data": 0.44900367963473475,
+      "DALI proposals": 1.106767297349803,
+      "uniform random": 1.0195673241305294
+    },
+    "best_proposal_distance_percentile_mean": 29.7,
+    "best_proposal_distance_percentile_per_seed": [
+      47.0,
+      31.0,
+      46.0,
+      47.0,
+      37.0,
+      16.0,
+      7.000000000000001,
+      25.0,
+      31.0,
+      10.0
+    ]
+  },
+  "power_plant": {
+    "median_knn5": {
+      "warm-start (self)": 0.5887877464914368,
+      "held-out data": 0.5936539084695089,
+      "DALI proposals": 0.8999059239804494,
+      "uniform random": 1.765931518585969
+    },
+    "best_proposal_distance_percentile_mean": 43.2,
+    "best_proposal_distance_percentile_per_seed": [
+      49.0,
+      60.0,
+      15.0,
+      56.00000000000001,
+      10.0,
+      24.0,
+      24.0,
+      89.0,
+      68.0,
+      37.0
+    ]
+  }
+}
