@@ -76,7 +76,8 @@ all run from inside `code/`:
 problems_synthetic.py        # analytical test functions, 3x3 Gaussian-mixture family,
                              # constrained Branin / constrained 6-D landscape, DTLZ2
 run_synthetic_benchmark.py   # standard functions, sparsity-coverage family,
-                             # constrained problems, LE diagnostic, warm-start sweep
+                             # constrained problems (--warm-n for the warm-start sweep)
+run_dali_le.py               # local-exploitation (LE) diagnostic + LE-only control
 run_synthetic_moo_dtlz2.py   # DTLZ2 (M=3, D=6): DALI vs qNEHVI vs NSGA-II
 run_dali_v2_logx.py          # proposal-coordinate logging on the emulator datasets
 make_revision_figs.py        # Fig. 10 and Fig. S12-S15 from the raw CSVs
